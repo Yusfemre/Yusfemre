@@ -2,7 +2,7 @@
 
 <h3 align="center"> Teknoloji meraklısı bir Yönetim Bilişim Sistemleri öğrencisiyim. </h3>
 <h3 align="center">Şuanda Veri bilimi,Yapay Zeka, Mobil Uygulama,Web Tasarımı gibi alanlara
-ilgi duyuyorum kendimi geliştiriyorum </h3>
+ilgi duyuyorum ve kendimi geliştiriyorum </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Yusfemre&label=Profil%20Görüntüleme&color=0e75b6&style=flat" alt="Yusfemre" />
